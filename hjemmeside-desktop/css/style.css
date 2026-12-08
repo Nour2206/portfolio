@@ -110,18 +110,8 @@ nav a:hover {
 .button:hover {
     background-color: var(--groen);
 }
-
-/* Footer */
-
-footer {
-    background-color: var(--blaa);
-    color: var(--creme);
-    text-align: center;
-    padding: 25px;
-}
-/* Kompetencebånd - Desktop */
-
 .kompetencer {
+    width: 100%;
     display: flex;
     justify-content: space-evenly;
     align-items: center;
@@ -133,9 +123,16 @@ footer {
     letter-spacing: 1px;
 }
 
-/* Glimmerstjerner */
-
 .glimmer {
     font-size: 24px;
     color: var(--creme);
+}
+
+/* Footer */
+
+footer {
+    background-color: var(--blaa);
+    color: var(--creme);
+    text-align: center;
+    padding: 25px;
 }
