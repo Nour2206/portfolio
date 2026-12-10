@@ -583,3 +583,96 @@ footer p {
     height:auto
     margin:20px auto 28px;
 }
+.kontakt-side > header,
+.kontakt-side > main,
+.kontakt-side > footer {
+    max-width: 1032px;
+    margin-inline: auto;
+    box-sizing: border-box;
+}
+
+.kontakt-side > header {
+    background: #f3eddf;
+}
+
+.kontakt-side > main {
+    background: white;
+}
+
+.kontakt-side .kontakt {
+    padding: 36px 20px 58px;
+    color: #394d65;
+    font-family: "Inter";
+    font-style: normal;
+    text-align: center;
+}
+
+.kontakt-side .kontakt-intro {
+    margin: 0 0 19px;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 36px;
+}
+
+.kontakt-side h1.kontakt-titel {
+    margin: 0;
+    font-family: "Playfair Display";
+    font-size: clamp(36px, 7vw, 65px);
+    font-weight: 400;
+    line-height: 1.15;
+}
+
+.kontakt-side .kontakt-titel em {
+    color: #b64b38;
+    font-style: italic;
+}
+
+.kontakt-side .kontakt-bue {
+    display: block;
+    width: min(100%, 403px);
+    height: auto;
+    margin: 19px auto 26px;
+}
+
+.kontakt-side .kontakt-beskrivelse {
+    margin: 0 0 35px;
+    font-size: 24px;
+    line-height: 34px;
+}
+
+.kontakt-side .kontakt-liste {
+    max-width: 440px;
+    margin: 0 auto;
+    padding: 0;
+    list-style: none;
+    text-align: left;
+}
+
+.kontakt-side .kontakt-liste a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 6px 0 17px;
+    border-bottom: 1px solid #b9ab92;
+    color: #394d65;
+    font-size: 18px;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.kontakt-side .kontakt-ikon {
+    display: grid;
+    place-items: center;
+    flex: 0 0 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #536b53;
+}
+
+.kontakt-side .kontakt-ikon img {
+    width: 20px;
+    height: 20px;
+}
+.kontakt-side>main{
+    background:white;
+}
