@@ -1,6 +1,5 @@
-
 <!DOCTYPE html>
-<html lang="da" xmlns="http://www.w3.org/1999/html">
+<html lang="da">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport"
@@ -14,7 +13,7 @@
 </head>
 
 <body>
-
+<a class="spring-link" href="#indhold">Gå til indhold</a>
 <header>
     <a href="index.html">
         <img src="images/logo.png"
@@ -22,8 +21,12 @@
              class="logo">
     </a>
 
-    <nav>
-        <a href="index.html">Forside</a>
+    <nav aria-label="Hovedmenu">
+        <button class="menu-knap" type="button"
+                aria-label="Åbn menu" aria-expanded="false"
+                aria-controls="hovedmenu">☰</button>
+        <nav id="hovedmenu" aria-label="Hovedmenu">
+        <a href="index.html" aria-current="page">Forside</a>
         <a href="om-mig.html">Om mig</a>
         <a href="projekter.html">Projekter</a>
         <a href="maleri.html">Maleri</a>
@@ -31,7 +34,7 @@
     </nav>
 </header>
 
-<main>
+<main id="indhold">
 
     <section class="hero">
 
@@ -50,23 +53,24 @@
                 Udforsk mine projekter →
             </a>
             <img src="images/glimmer.gif"
+                 class="glimmer-bue"
                  alt=""
                  width="440">
         </div>
 
         <div class="hero-image">
-            <img src="images/nour.png"
+            <img src="images/Nour.png"
                  alt="Portræt af Nour">
         </div>
 
     </section>
-    <section class="kompetencer">
+    <div class="kompetencer">
         <span>UX/UI DESIGN</span>
-        <span class="glimmer">✦</span>
-        <span>KUNST &#38; GRAFISK DESIGN</span>
-        <span class="glimmer">✦</span>
+        <span class="glimmer" aria-hidden="true">✦</span>
+        <span>KUNST &amp; GRAFISK DESIGN</span>
+        <span class="glimmer" aria-hidden="true">✦</span>
         <span>HTML &amp; CSS</span>
-    </section>
+    </div>
 
     <section class="projekter">
 
@@ -80,24 +84,24 @@
         <div class="projekt-grid">
 
             <article class="projekt-kort">
-                <a href="projekter.html">
-                    <img src="images/dmju.png" alt="DMJU hjemmeside">
+                <a href="projekter.html#dmju">
+                    <img src="images/dmju.png" alt="">
                     <h3>DMJU – UX-redesign</h3>
                     <p>UX/UI-design · Hjemmeside</p>
                 </a>
             </article>
 
             <article class="projekt-kort">
-                <a href="projekter.html">
-                    <img src="images/the-italian.png" alt="The Italian">
+                <a href="projekter.html#the-italian">
+                    <img src="images/the-italian.png" alt="">
                     <h3>The Italian</h3>
                     <p>Webdesign · Visuel identitet</p>
                 </a>
             </article>
 
             <article class="projekt-kort">
-                <a href="projekter.html">
-                    <img src="images/forma.png" alt="FORMA logo">
+                <a href="projekter.html#forma">
+                    <img src="images/forma.png" alt="">
                     <h3>FORMA – Logo</h3>
                     <p>Grafisk design · Logo</p>
                 </a>
@@ -106,16 +110,40 @@
         </div>
 
     </section>
-
-
 </main>
 
-
-
-
 <footer>
+
+    <div class="sociale-ikoner">
+
+        <a href="mailto:non003@edu.zealand.dk">
+            <img src="images/E-mail.svg" alt="E-mail">
+        </a>
+
+        <a href="https://www.instagram.com/nour9/"
+           target="_blank" rel="noopener noreferrer">
+            <img src="images/Instagram.svg" alt="Instagram">
+        </a>
+
+        <a href="https://www.linkedin.com/in/nouralshreki/"
+           target="_blank" rel="noopener noreferrer">
+            <img src="images/LinkedIn.svg" alt="LinkedIn">
+        </a>
+
+    </div>
+
     <p>© 2026 Nour – Portfolio</p>
 </footer>
+<script>
+    const menuKnap = document.querySelector(".menu-knap");
 
+    menuKnap.addEventListener("click", () => {
+        const erAaben = menuKnap.getAttribute("aria-expanded") === "true";
+
+        menuKnap.setAttribute("aria-expanded", String(!erAaben));
+        menuKnap.setAttribute("aria-label", erAaben ? "Åbn menu" : "Luk menu");
+    });
+    
+</script>
 </body>
 </html>
